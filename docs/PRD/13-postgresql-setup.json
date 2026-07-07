@@ -1,0 +1,21 @@
+{
+  "database": {
+    "engine": "PostgreSQL 17",
+    "management": "pgAdmin 4",
+    "database_name": "repair_monitoring"
+  },
+  "steps": [
+    "Install PostgreSQL",
+    "Install pgAdmin",
+    "Create Database repair_monitoring",
+    "Configure Laravel .env",
+    "Run php artisan migrate",
+    "Run php artisan db:seed"
+  ],
+  "naming_convention": {
+    "table": "snake_case_plural",
+    "column": "snake_case",
+    "primary_key": "id",
+    "foreign_key": "table_id"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "workflows": [
+    {
+      "name": "Quotation Form Import",
+      "steps": [
+        "User Login",
+        "Open Import Page",
+        "Upload Multiple PDF",
+        "System Validate File",
+        "System Extract Text",
+        "System Read Required Fields",
+        "Display Preview",
+        "User Verify Data",
+        "Import To Database",
+        "Delete Temporary PDF",
+        "Save Import Log"
+      ]
+    },
+    {
+      "name": "Repair Monitoring",
+      "steps": [
+        "Open Dashboard",
+        "Display Summary Card",
+        "Calculate Repair Days",
+        "Identify Overdue Repair",
+        "Display Chart",
+        "Search Repair",
+        "Filter Repair",
+        "View Repair Detail"
+      ]
+    },
+    {
+      "name": "Report Generation",
+      "steps": [
+        "Open Report Page",
+        "Select Filter",
+        "Generate Report",
+        "Export PDF atau Excel"
+      ]
+    }
+  ]
+}

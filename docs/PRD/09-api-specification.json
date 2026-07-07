@@ -1,0 +1,64 @@
+{
+  "authentication": [
+    {
+      "method": "POST",
+      "endpoint": "/login"
+    },
+    {
+      "method": "POST",
+      "endpoint": "/logout"
+    }
+  ],
+  "dashboard": [
+    {
+      "method": "GET",
+      "endpoint": "/dashboard"
+    }
+  ],
+  "imports": [
+    {
+      "method": "POST",
+      "endpoint": "/imports/upload"
+    },
+    {
+      "method": "POST",
+      "endpoint": "/imports/preview"
+    },
+    {
+      "method": "POST",
+      "endpoint": "/imports/confirm"
+    },
+    {
+      "method": "GET",
+      "endpoint": "/imports/history"
+    }
+  ],
+  "repairs": [
+    {
+      "method": "GET",
+      "endpoint": "/repairs"
+    },
+    {
+      "method": "GET",
+      "endpoint": "/repairs/{id}"
+    },
+    {
+      "method": "PUT",
+      "endpoint": "/repairs/{id}"
+    }
+  ],
+  "reports": [
+    {
+      "method": "GET",
+      "endpoint": "/reports"
+    },
+    {
+      "method": "GET",
+      "endpoint": "/reports/export/excel"
+    },
+    {
+      "method": "GET",
+      "endpoint": "/reports/export/pdf"
+    }
+  ]
+}

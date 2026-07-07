@@ -1,0 +1,44 @@
+{
+  "pages": [
+    {
+      "name": "Login",
+      "route": "/login"
+    },
+    {
+      "name": "Dashboard",
+      "route": "/dashboard"
+    },
+    {
+      "name": "Import Quotation Form",
+      "route": "/imports"
+    },
+    {
+      "name": "Preview Import",
+      "route": "/imports/preview"
+    },
+    {
+      "name": "Repair List",
+      "route": "/repairs"
+    },
+    {
+      "name": "Repair Detail",
+      "route": "/repairs/{id}"
+    },
+    {
+      "name": "Import History",
+      "route": "/imports/history"
+    },
+    {
+      "name": "Reports",
+      "route": "/reports"
+    },
+    {
+      "name": "Profile",
+      "route": "/profile"
+    },
+    {
+      "name": "404",
+      "route": "/404"
+    }
+  ]
+}

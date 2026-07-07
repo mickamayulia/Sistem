@@ -1,0 +1,39 @@
+{
+  "project": {
+    "name": "Repair Monitoring Information System",
+    "short_name": "RMIS",
+    "version": "1.0.0",
+    "status": "Planning",
+    "author": "Micka Mayulia Utama",
+    "client": "PT Raf Robian Pratama",
+    "project_type": "Project Kerja Praktik "
+  },
+  "architecture": {
+    "pattern": "MVC",
+    "framework": "Laravel 12",
+    "database": "PostgreSQL",
+    "frontend": "Blade + Bootstrap 5"
+  },
+  "documents": [
+    "01-project-overview.json",
+    "02-system-context.json",
+    "03-tech-stack.json",
+    "04-database-schema.json",
+    "05-business-rules.json",
+    "06-user-roles.json",
+    "07-feature-specification.json",
+    "08-page-specification.json",
+    "09-api-specification.json",
+    "10-workflow.json",
+    "11-ui-design.json",
+    "12-environment.json",
+    "13-postgresql-setup.json",
+    "14-development-guidelines.json",
+    "15-testing.json",
+    "16-error-handling.json",
+    "17-deployment.json",
+    "18-future-improvements.json",
+    "19-ai-development-rules.json",
+    "20-prompt-library.json"
+  ]
+}

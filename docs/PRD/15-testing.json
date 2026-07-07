@@ -1,0 +1,49 @@
+{
+  "testing": {
+    "method": "Manual Testing",
+    "modules": [
+      {
+        "module": "Authentication",
+        "test_cases": [
+          "Login Success",
+          "Login Failed",
+          "Logout"
+        ]
+      },
+      {
+        "module": "PDF Import",
+        "test_cases": [
+          "Upload Multiple PDF",
+          "Reject Non PDF",
+          "Extract Success",
+          "Preview Success",
+          "Save Success"
+        ]
+      },
+      {
+        "module": "Repair Management",
+        "test_cases": [
+          "View Repair",
+          "Edit Repair",
+          "Search Repair",
+          "Filter Repair"
+        ]
+      },
+      {
+        "module": "Dashboard",
+        "test_cases": [
+          "Summary Card",
+          "Chart Display",
+          "Overdue Detection"
+        ]
+      },
+      {
+        "module": "Report",
+        "test_cases": [
+          "Export Excel",
+          "Export PDF"
+        ]
+      }
+    ]
+  }
+}

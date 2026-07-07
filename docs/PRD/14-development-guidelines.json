@@ -1,0 +1,27 @@
+{
+  "architecture": {
+    "pattern": "MVC + Service Layer",
+    "controllers": "Only handle HTTP Request",
+    "services": "Business Logic",
+    "models": "Eloquent ORM"
+  },
+  "coding_standard": {
+    "php": "PSR-12",
+    "validation": "Laravel Form Request",
+    "date_library": "Carbon"
+  },
+  "project_rules": [
+    "Business logic tidak boleh ditulis di Controller.",
+    "Gunakan Service untuk proses import PDF.",
+    "Gunakan Eloquent ORM.",
+    "Gunakan Migration.",
+    "Gunakan Seeder hanya untuk akun awal."
+  ],
+  "folder_structure": {
+    "controllers": "app/Http/Controllers",
+    "models": "app/Models",
+    "services": "app/Services",
+    "views": "resources/views",
+    "migrations": "database/migrations"
+  }
+}

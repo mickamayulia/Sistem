@@ -1,0 +1,28 @@
+{
+  "future_modules": [
+    {
+      "module": "Email Integration",
+      "description": "Mengambil Quotation Form langsung dari email perusahaan."
+    },
+    {
+      "module": "OCR",
+      "description": "Mendukung berbagai format PDF."
+    },
+    {
+      "module": "Inventory Integration",
+      "description": "Terhubung dengan data stok komponen."
+    },
+    {
+      "module": "Repair Timeline",
+      "description": "Visualisasi timeline pengerjaan repair."
+    },
+    {
+      "module": "Notification",
+      "description": "Notifikasi repair melewati 12 hari."
+    },
+    {
+      "module": "Audit Log",
+      "description": "Riwayat perubahan setiap data."
+    }
+  ]
+}

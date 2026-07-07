@@ -1,0 +1,23 @@
+{
+  "deployment": {
+    "environment": "Production",
+    "web_server": [
+      "Apache",
+      "Nginx"
+    ],
+    "php": "8.3",
+    "database": "PostgreSQL 17"
+  },
+  "steps": [
+    "Clone Repository",
+    "Install Composer",
+    "Install Node Modules",
+    "Copy .env",
+    "Generate APP_KEY",
+    "Setup PostgreSQL",
+    "Run Migration",
+    "Run Seeder",
+    "Build Assets",
+    "Deploy"
+  ]
+}

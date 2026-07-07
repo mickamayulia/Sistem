@@ -1,0 +1,27 @@
+{
+  "application": {
+    "name": "Repair Monitoring Information System",
+    "environment": "local",
+    "timezone": "Asia/Jakarta",
+    "locale": "id",
+    "debug": true
+  },
+  "php": {
+    "version": "8.3"
+  },
+  "laravel": {
+    "version": "12"
+  },
+  "database": {
+    "connection": "pgsql",
+    "host": "127.0.0.1",
+    "port": 5432,
+    "database": "repair_monitoring",
+    "username": "postgres",
+    "password": "********"
+  },
+  "storage": {
+    "temporary_pdf": "storage/app/temp/pdf",
+    "exports": "storage/app/exports"
+  }
+}

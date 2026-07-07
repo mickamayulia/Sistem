@@ -1,0 +1,32 @@
+{
+  "prompts": [
+    {
+      "title": "Generate Migration",
+      "prompt": "Generate Laravel migration berdasarkan database schema RMIS."
+    },
+    {
+      "title": "Generate Repair Model",
+      "prompt": "Generate Laravel Repair Model beserta fillable."
+    },
+    {
+      "title": "Generate Import Service",
+      "prompt": "Generate ImportService untuk proses upload dan import PDF."
+    },
+    {
+      "title": "Generate PDF Parser",
+      "prompt": "Generate PDFExtractionService menggunakan smalot/pdfparser."
+    },
+    {
+      "title": "Generate Dashboard",
+      "prompt": "Generate dashboard Bootstrap 5 dengan Chart.js."
+    },
+    {
+      "title": "Generate CRUD Repair",
+      "prompt": "Generate halaman Repair menggunakan Blade."
+    },
+    {
+      "title": "Generate Export",
+      "prompt": "Generate Export Excel dan PDF."
+    }
+  ]
+}

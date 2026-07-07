@@ -1,0 +1,27 @@
+{
+  "backend": [
+    "Gunakan Laravel 12.",
+    "Gunakan PostgreSQL.",
+    "Gunakan Eloquent ORM.",
+    "Gunakan Service Layer.",
+    "Gunakan Migration."
+  ],
+  "frontend": [
+    "Gunakan Blade.",
+    "Gunakan Bootstrap 5.",
+    "Dashboard harus responsive.",
+    "Gunakan Chart.js."
+  ],
+  "database": [
+    "Repair Days dihitung otomatis.",
+    "Remaining Days dihitung otomatis.",
+    "PDF tidak disimpan permanen.",
+    "Semua data berasal dari hasil ekstraksi PDF."
+  ],
+  "coding": [
+    "Controller hanya menerima request.",
+    "Business Logic ditempatkan pada Service.",
+    "Gunakan Carbon.",
+    "Gunakan Form Request Validation."
+  ]
+}

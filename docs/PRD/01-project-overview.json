@@ -1,0 +1,34 @@
+{
+  "project_information": {
+    "project_name": "Repair Monitoring Information System",
+    "abbreviation": "RMIS",
+    "version": "1.0.0",
+    "organization": "PT Raf Robian Pratama",
+    "industry": "Heavy Equipment Component Repair",
+    "project_category": "Information System",
+    "development_type": "Project Kerja Praktik"
+  },
+  "background": {
+    "current_condition": "Quotation Form dikirim melalui email dalam bentuk PDF. Staff PPC membuka setiap PDF secara manual kemudian mengetik ulang data ke spreadsheet sebagai media monitoring repair.",
+    "main_problem": [
+      "Input data dilakukan secara manual.",
+      "Setiap PDF membutuhkan waktu sekitar 3–5 menit untuk dipindahkan ke spreadsheet.",
+      "Semakin banyak Quotation Form, semakin besar beban administrasi.",
+      "Berpotensi terjadi kesalahan input data.",
+      "Monitoring masih bergantung pada spreadsheet."
+    ]
+  },
+  "project_objectives": [
+    "Mengurangi proses input data manual.",
+    "Mengotomatisasi ekstraksi data Quotation Form PDF.",
+    "Menyimpan data repair dalam database terpusat.",
+    "Menyediakan dashboard monitoring repair.",
+    "Mempermudah pencarian dan pelaporan data repair."
+  ],
+  "success_indicator": [
+    "Data Quotation Form dapat diimpor langsung ke sistem.",
+    "Data repair tersimpan di PostgreSQL.",
+    "Dashboard menampilkan status repair secara otomatis.",
+    "Proses input lebih cepat dibanding metode spreadsheet."
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "roles": [
+    {
+      "name": "PPC Staff",
+      "description": "Bertanggung jawab mengimpor Quotation Form PDF, memverifikasi hasil ekstraksi, mengelola data repair, dan melakukan monitoring.",
+      "permissions": [
+        "login",
+        "view_dashboard",
+        "upload_multiple_pdf",
+        "preview_import",
+        "confirm_import",
+        "view_repair",
+        "edit_repair",
+        "search_repair",
+        "filter_repair",
+        "export_report",
+        "view_import_history"
+      ]
+    },
+    {
+      "name": "Manager",
+      "description": "Melakukan monitoring performa repair melalui dashboard dan laporan.",
+      "permissions": [
+        "login",
+        "view_dashboard",
+        "view_repair",
+        "search_repair",
+        "filter_repair",
+        "export_report"
+      ]
+    }
+  ]
+}

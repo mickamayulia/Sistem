@@ -1,0 +1,48 @@
+{
+  "database": {
+    "name": "repair_monitoring",
+    "engine": "PostgreSQL"
+  },
+  "tables": [
+    {
+      "name": "users",
+      "description": "Menyimpan akun pengguna sistem."
+    },
+    {
+      "name": "repairs",
+      "description": "Menyimpan hasil ekstraksi Quotation Form."
+    },
+    {
+      "name": "import_logs",
+      "description": "Menyimpan riwayat proses import PDF."
+    }
+  ],
+  "repair_fields": [
+    "part_number",
+    "job_no",
+    "customer_name",
+    "wo",
+    "an",
+    "po",
+    "qty_in",
+    "qty_out",
+    "date_in",
+    "date_out",
+    "unit_model",
+    "part_description",
+    "soh",
+    "remarks",
+    "status"
+  ],
+  "calculated_fields": [
+    "repair_days",
+    "remaining_days"
+  ],
+  "relationships": [
+    {
+      "parent": "users",
+      "child": "import_logs",
+      "type": "One To Many"
+    }
+  ]
+}

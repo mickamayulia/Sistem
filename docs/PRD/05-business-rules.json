@@ -1,0 +1,26 @@
+{
+  "document_rules": [
+    "Quotation Form merupakan sumber utama data repair.",
+    "Satu Quotation Form menghasilkan satu data repair.",
+    "Satu email dapat memiliki lebih dari satu Quotation Form PDF."
+  ],
+  "import_rules": [
+    "Sistem mendukung upload beberapa PDF sekaligus.",
+    "Hanya file PDF yang dapat diunggah.",
+    "PDF hanya digunakan selama proses ekstraksi.",
+    "PDF dihapus setelah proses import selesai.",
+    "Pengguna wajib melakukan verifikasi sebelum data disimpan."
+  ],
+  "repair_rules": [
+    "Repair Days dihitung dari Date Out dikurangi Date In.",
+    "Jika Date Out kosong maka Repair Days dihitung menggunakan tanggal hari ini.",
+    "Repair lebih dari 12 hari akan ditandai sebagai Overdue.",
+    "Status repair diperbarui secara otomatis berdasarkan kondisi data."
+  ],
+  "validation_rules": [
+    "Job Number tidak boleh kosong.",
+    "Part Number tidak boleh kosong.",
+    "Date In wajib diisi.",
+    "Date Out tidak boleh lebih kecil dari Date In."
+  ]
+}

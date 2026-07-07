@@ -1,0 +1,30 @@
+{
+  "backend": {
+    "framework": "Laravel 12",
+    "language": "PHP 8.3"
+  },
+  "frontend": {
+    "template_engine": "Blade",
+    "css_framework": "Bootstrap 5",
+    "javascript": "Vanilla JavaScript"
+  },
+  "database": {
+    "engine": "PostgreSQL 17",
+    "management_tool": "pgAdmin 4"
+  },
+  "authentication": {
+    "package": "Laravel Breeze"
+  },
+  "libraries": {
+    "pdf_parser": "smalot/pdfparser",
+    "excel_export": "maatwebsite/excel",
+    "pdf_export": "barryvdh/laravel-dompdf",
+    "chart": "Chart.js",
+    "datetime": "Carbon"
+  },
+  "development_tools": {
+    "editor": "Visual Studio Code",
+    "api_testing": "Postman",
+    "version_control": "Git"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "validation": {
+    "upload": [
+      {
+        "code": "PDF001",
+        "message": "File harus berformat PDF."
+      },
+      {
+        "code": "PDF002",
+        "message": "Ukuran file melebihi batas maksimum."
+      },
+      {
+        "code": "PDF003",
+        "message": "PDF tidak dapat dibaca."
+      }
+    ],
+    "parsing": [
+      {
+        "code": "PARSE001",
+        "message": "Job Number tidak ditemukan."
+      },
+      {
+        "code": "PARSE002",
+        "message": "Part Number tidak ditemukan."
+      },
+      {
+        "code": "PARSE003",
+        "message": "Tanggal tidak valid."
+      }
+    ],
+    "database": [
+      {
+        "code": "DB001",
+        "message": "Gagal menyimpan data repair."
+      },
+      {
+        "code": "DB002",
+        "message": "Job Number sudah ada."
+      }
+    ]
+  },
+  "http_pages": [
+    "401",
+    "403",
+    "404",
+    "500"
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "modules": [
+    {
+      "module": "Authentication",
+      "priority": "High",
+      "features": [
+        "Login",
+        "Logout"
+      ]
+    },
+    {
+      "module": "Dashboard",
+      "priority": "High",
+      "features": [
+        "Summary Card",
+        "Repair Status Chart",
+        "Monthly Repair Chart",
+        "Recent Repair Table",
+        "Overdue List"
+      ]
+    },
+    {
+      "module": "Quotation Form Import",
+      "priority": "Highest",
+      "features": [
+        "Multiple PDF Upload",
+        "Automatic PDF Parsing",
+        "Preview Extracted Data",
+        "Validation Result",
+        "Import Confirmation",
+        "Import History"
+      ]
+    },
+    {
+      "module": "Repair Data",
+      "priority": "High",
+      "features": [
+        "View Repair",
+        "Edit Repair",
+        "Search",
+        "Filter",
+        "Repair Detail"
+      ]
+    },
+    {
+      "module": "Monitoring",
+      "priority": "High",
+      "features": [
+        "Repair Days Calculation",
+        "Overdue Detection",
+        "Status Badge",
+        "Repair Statistics"
+      ]
+    },
+    {
+      "module": "Report",
+      "priority": "Medium",
+      "features": [
+        "Export Excel",
+        "Export PDF"
+      ]
+    }
+  ]
+}
